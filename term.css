@@ -1,0 +1,283 @@
+body {
+	padding-top: 60px;
+	padding-left:20px;
+	padding-right:20px;
+	padding-bottom:100px;
+}
+
+.header {
+	width:100%;
+	border-radius:5px;
+	background-image: linear-gradient(
+		rgba(144, 146, 146, 0.1)),url(pictures/flag.png);
+	background-position: center;
+	background-size: cover;
+	position: relative;
+
+}
+
+
+.main-grid {
+	display:grid;
+	grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+	row-gap:50px;
+	column-gap:80px;
+	align-items: center;
+	
+	
+	
+	
+	}
+	
+.div-two-term,
+.div-one-term {
+	display:grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	row-gap:10px;
+	column-gap:15px;
+	align-items:center;
+	border: 2px solid darkred;
+	border-radius:10px;
+	background-color:rgba(253, 213, 251, 0.4);
+}
+.div-one-term {
+	background-color:rgba(253, 213, 251, 0.4);
+}
+
+.css-ruto,
+.css-sifuna {
+	margin-left:10px;
+	margin-right:10px;
+	max-width:300px;
+	max-height:200px;
+	object-fit:contain;
+
+
+}
+.ruto-view,
+.sifuna-view,
+.fred-view{
+	margin-left:35px;
+	justify-content:center;
+}
+
+.vote-button,
+.change-button,
+.ok-button,
+.cansel-button {
+	background-color:darkred;
+	color:white;
+	font-family:arial;
+	font-size:25px;
+	padding: 4px 7px;
+	border:none;
+	margin-right: 20px;
+	margin-left:10px;
+	margin-top:14px;
+	margin-bottom: 10px;
+	border-radius: 4px;
+	cursor:pointer;
+	align-items: space-between;
+
+}
+.ok-button,
+.cansel-button,
+.cansel-link{
+	background-color:green;
+	color:white;
+
+}
+
+
+.vote-button:hover,
+.change-button:hover,
+ {
+	opacity: 0.6;
+}
+.ok-button:hover,
+.cansel-button:hover,
+.cansel-link:hover {
+		background-color:white;
+		color:black;
+}
+.cansel-button:active{
+	background-color:lightpink;
+}
+.ok-button:active{
+	background-color: lightblue;
+}
+.vote-button:active,
+.change-button:active,
+{
+	background-color: white;
+	color: darkred;
+}
+
+
+.sifuna,
+.ruto {width:300px;
+	height:210px
+	margin-right:50px;
+}
+.title {
+
+	font-family:arial;
+	font-size:30px;
+	font-weight:bold;
+	color: red;
+	
+}
+.title1 {
+	display:flex;
+	position:fixed;
+	z-index:100px;
+	border: 1px solid black;
+	top:0px;
+	left:0;
+	right:0;
+	height:50px;
+	background-color:grey;
+	color:white;
+	align-items:center;
+	justify-content: space-between;
+	padding-left:5px;
+	padding-right:5px;
+	font-size:30px;
+}
+
+.right {
+ flex: 1;
+ max-width: 160px;
+
+
+	
+}
+
+.name,
+.total-size {
+	font-size: 30px;
+	color: rgb(0, 0, 0);
+	font-weight: 700;	
+}
+.pay-option,
+.sorry-div{
+
+	
+	max-width:380px;
+	z-index:100px;
+	width: 350px;
+	position:fixed;
+	top:100px;
+	left:300px;
+	right:400px, auto;
+	align-items:center;
+	justify-content:center;
+	padding: 2px;
+	border-radius:3px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.sorry-div{
+	display:flex;
+	flex-direction:column;
+	flex:1;
+	gap:10px;
+	border: none;
+	border-radius:22px;
+}
+.error{
+	display:flex;
+	flex-direction:column;
+	flex:1;
+	gap:10px;
+	border: none;
+	border-radius:22px;
+	background-color:blue;
+	align-items:center;
+	justify-content:center;
+	padding:8px;
+}
+.sorry-message {
+	
+	color:white;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	font-size: 20px;
+	
+	
+	
+}
+@media(max-width:550px){
+	.pay-option {
+		display:user;
+	}
+}
+
+
+.amount-text,
+.number-text {
+	
+	display:flex;
+	flex:1;
+	justify-content:center;
+	align-items: center;
+	margin-bottom:20px;
+	font-weight:500;
+	font-size:20px;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.amount-text{
+	background-color: black;
+	color:white;
+}
+.number-text {
+	background-color: white;
+	color:black;
+}
+.number-input {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 19px;
+	font-weight: 500;
+	padding: 4px 10px;
+	display:flex;
+	flex:1;
+	max-width:300px;
+	width:0;
+	display:block;
+	border:none;
+	border-radius:6px;
+	background-color:;
+	
+}
+.input-div{
+	display:flex;
+	margin-bottom:10px;
+	align-items:center;
+	justify-content:center;
+
+	
+}
+.button2 {
+	display:flex;
+	padding-left:5px;
+	padding-right:5px;
+	justify-content:space-between;
+	
+}
+.cansel-link {
+		text-decoration:none;
+		flex:1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
