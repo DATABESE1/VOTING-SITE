@@ -65,23 +65,18 @@ function paymentdiv(){
 			<div class="amount-text">Enter Amount: Min Ksh 10 Bob</div>
 			<div class="number-text"> Enter Safaricom phone number</div>
 			<div class="input-div">
-			<input class="js-number-input number-input" placeholder="+254">
+			<input class="js-number-input number-input" placeholder="+254 enter phone">
 			</div>
 			<div class="button2">
 			<button class="js-ok-button ok-button">OK</button>
 			<button class="js-cansel-button cansel-button">
 			<a href="index.html" class="cansel-link">Cansel</a>
-			
 			</button>
 			</div>
 			</section`
 			
 document.querySelector('.js-pay').innerHTML = input;
 }
-
-
-
-
 
 
 function errorMessage() {
