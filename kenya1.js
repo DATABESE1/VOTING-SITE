@@ -70,7 +70,7 @@ function paymentdiv(){
 			<div class="button2">
 			<button class="js-ok-button ok-button">OK</button>
 			<button class="js-cansel-button cansel-button">
-			<a href="TWO TERMS VS ONE TERM.html" class="cansel-link">Cansel</a>
+			<a href="index.html" class="cansel-link">Cansel</a>
 			
 			</button>
 			</div>
